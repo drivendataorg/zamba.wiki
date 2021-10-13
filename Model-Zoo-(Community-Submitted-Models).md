@@ -1,3 +1,3 @@
 | Name | Description | Weights | Config |
 | ---- | --- | --- | --- |
-| Test | test | test | test |
+| model name | short model description | checkpoint file | configuration yaml file |
