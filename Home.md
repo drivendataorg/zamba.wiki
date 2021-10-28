@@ -1,6 +1,3 @@
-Welcome to the zamba wiki!
-
-
 ## Model Zoo
 
 We encourage users to share models they train with the broader conservation community. This is especially helpful if models are trained on new ecologies and/or new species. 
