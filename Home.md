@@ -6,7 +6,7 @@ Got a model to share with the community? Add a row to the Model Zoo table below!
 
 ## Running a model
 
-To use one of these models, download the weights file and the configuration file from the Model Zoo Wiki. You'll need to create a [prediction config](https://zamba.drivendata.org/docs/configurations) to use that at least contains the same `video_loader_config` from the configuration yaml you downloaded. Then you can run the model with:
+To use one of these models, download the weights file and the configuration file from the Model Zoo Wiki. You'll need to create a [prediction config](https://zamba.drivendata.org/docs/stable/configurations) to use that at least contains the same `video_loader_config` from the configuration yaml you downloaded. Then you can run the model with:
 
 ```console
 $ zamba predict --checkpoint downloaded_weights.ckpt --config predict_config.yaml
