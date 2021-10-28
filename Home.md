@@ -15,6 +15,8 @@ To use one of these models, download the weights file and the configuration file
 $ zamba predict --checkpoint downloaded_weights.ckpt --config predict_config.yaml
 ```
 
+## Community Model Zoo
+
 | Name | Description | Weights | Config | Contact (GH username, org, etc.) |
 | ---- | --- | --- | --- | -- |
 | model name | short model description | [public link to checkpoint file](link_goes_here) | [public link to config yaml file](link_goes_here)| contributor |
